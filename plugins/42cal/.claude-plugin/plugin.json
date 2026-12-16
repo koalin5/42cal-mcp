@@ -1,0 +1,10 @@
+{
+  "name": "42cal",
+  "version": "1.0.0",
+  "description": "Search running races worldwide and plan race day with 42cal.",
+  "author": { "name": "42cal", "email": "support@42cal.com" },
+  "privacyPolicyUrl": "https://www.42cal.com/privacy-directory",
+  "homepage": "https://www.42cal.com",
+  "repository": "https://github.com/koalin5/42cal-mcp",
+  "keywords": ["running", "marathon", "race calendar", "pace calculator"]
+}

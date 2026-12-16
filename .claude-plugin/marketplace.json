@@ -1,0 +1,8 @@
+{
+  "metadata": { "description": "Running race search and race day calculators from 42cal." },
+  "name": "42cal-tools",
+  "owner": { "name": "42cal", "email": "support@42cal.com" },
+  "plugins": [
+    { "name": "42cal", "source": "./plugins/42cal", "description": "Search running races worldwide and plan race day with 42cal." }
+  ]
+}

@@ -2,7 +2,30 @@
 
 Find running races worldwide, compare courses and plan race day in English or Spanish. [42cal](https://www.42cal.com) hosts the read-only MCP server. This repository contains the public directory manifest and connection instructions.
 
-## Connect
+## Claude
+
+[Add 42cal in Claude](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=42cal&connectorUrl=https%3A%2F%2Fwww.42cal.com%2Fapi%2Fmcp). Check the server address, add the custom connector and connect. Availability depends on your workspace settings.
+
+## Claude Code
+
+Choose one method. Install from the 42cal marketplace in Claude Code:
+
+```text
+/plugin install 42cal --marketplace koalin5/42cal-mcp
+```
+
+Or add directly from your project shell:
+
+```sh
+claude mcp add --scope local --transport http 42cal https://www.42cal.com/api/mcp
+claude mcp get 42cal
+```
+
+## ChatGPT
+
+If your workspace allows [custom MCP connections](https://help.openai.com/en/articles/12584461-connecting-custom-mcp-servers-in-chatgpt), add the URL below as a remote MCP server named 42cal with no authentication. Public listing status is independent of custom connections.
+
+## Other clients
 
 Add a remote **Streamable HTTP** server in your MCP client with the URL below. No 42cal account or API key is required.
 

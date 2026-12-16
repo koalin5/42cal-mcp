@@ -1,0 +1,6 @@
+{
+  "42cal": {
+    "type": "http",
+    "url": "https://www.42cal.com/api/mcp"
+  }
+}

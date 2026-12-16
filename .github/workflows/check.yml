@@ -1,0 +1,18 @@
+name: Check connector
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09
+        with:
+          persist-credentials: false
+      - run: |
+          jq -e '.plugins[0].source == "./plugins/42cal"' .claude-plugin/marketplace.json
+          jq -e '.name == "42cal"' plugins/42cal/.claude-plugin/plugin.json
+          jq -e '.["42cal"].url == "https://www.42cal.com/api/mcp"' plugins/42cal/.mcp.json
+          jq -e '.remotes[0].url == "https://www.42cal.com/api/mcp"' server.json
+          curl --fail --max-time 30 -sS https://www.42cal.com/api/mcp -H 'Content-Type: application/json' -H 'Accept: application/json, text/event-stream' -d '{"jsonrpc":"2.0","id":1,"method":"tools/list"}' |
+            jq -e '.result.tools | length == 8 and all(.annotations.readOnlyHint == true)'
