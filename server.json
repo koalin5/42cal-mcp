@@ -1,0 +1,11 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.koalin5/42cal",
+  "title": "42cal Running Race Calendar",
+  "description": "Find marathons, half marathons and running races worldwide. Compare courses and calculate race pace.",
+  "websiteUrl": "https://www.42cal.com",
+  "repository": {"url": "https://github.com/koalin5/42cal-mcp", "source": "github"},
+  "icons": [{"src":"https://www.42cal.com/icon-192.png","mimeType":"image/png","sizes":["192x192"]}],
+  "version": "1.0.0",
+  "remotes": [{"type": "streamable-http", "url": "https://www.42cal.com/api/mcp"}]
+}
